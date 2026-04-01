@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nikita Bank</title>
+    <link href="style.css" rel="stylesheet" />
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="main">
+      <div class="header">
+        <div class="left-panel-header">
+          <h1 class="header-selector">Мои карты</h1>
+          <h1 class="header-selector">Переводы</h1>
+        </div>
+        <div class="logo-header">
+          <img src="images/logo.png" class="logo" />
+        </div>
+        <div class="right-panel-header">
+          <h1 class="header-selector">Инфо</h1>
+          <h1 class="header-selector">Поддержка</h1>
+        </div>
+      </div>
+
+      <div class="cards-block">
+        <h1>Мои карты</h1>
+        <div class="cards">
+          <div class="first-card">
+            <div class="card-block">
+              <img src="images/card.png" class="card-icon" />
+              <p>1111</p>
+              <button class="bot-arrow" id="firstBotArrowBtn">
+                <img src="images/bot-arrow.png" class="bot-img" />
+              </button>
+            </div>
+            <div class="first-card-info" id="firstCardInfo">
+              <p class="card-number">Номер карты: 5536-9139-1078-1111</p>
+              <div class="card-balance-box">
+                <p class="balance-text">Баланс:</p>
+                <p class="balance-count" id="firstBalanceCount">0</p>
+                <p>₽</p>
+                <div>
+                  <button class="replenishBtn" id="firstReplenishBtn">
+                    Пополнить
+                  </button>
+                </div>
+              </div>
+              <div class="card-status-box">
+                <p class="status-text">Статус:</p>
+                <p class="status" id="firstCardStatus">Активна</p>
+                <div>
+                  <button class="banBtn" id="banBtn">Заблокировать</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cards-line"></div>
+
+          <div class="second-card">
+            <div class="card-block">
+              <img src="images/card.png" class="card-icon" />
+              <p>2222</p>
+              <button class="bot-arrow" id="secondBotArrowBtn">
+                <img src="images/bot-arrow.png" class="bot-img" />
+              </button>
+            </div>
+            <div class="second-card-info" id="secondCardInfo">
+              <p class="card-number">Номер карты: 5536-9139-1078-2222</p>
+              <div class="card-balance-box">
+                <p class="balance-text">Баланс:</p>
+                <p class="balance-count" id="secondBalanceCount">0</p>
+                <p>₽</p>
+                <div>
+                  <button class="replenishBtn" id="secondReplenishBtn">
+                    Пополнить
+                  </button>
+                </div>
+              </div>
+              <div class="card-status-box">
+                <p class="status-text">Статус:</p>
+                <p class="status" id="secondCardStatus">Активна</p>
+                <div>
+                  <button class="banBtn" id="secondCardBanBtn">
+                    Заблокировать
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="transfer-block">
+        <h1 class="transfer-text">Переводы</h1>
+        <div class="transfer-form">
+          <p>Кому вы хотите перевести деньги?</p>
+        </div>
+        <div class="users">
+          <div class="user-card" id="ruslanBlock">
+            <div class="user-avatar ruslan-avatar">
+              <h1>R</h1>
+            </div>
+            <p>Ruslan</p>
+          </div>
+          <div class="user-card" id="dronBlock">
+            <div class="user-avatar dron-avatar">
+              <h1>D</h1>
+            </div>
+            <p>Dron</p>
+          </div>
+        </div>
+        <div class="main-phone-transfer-block">
+          <div class="phone-transfer-block">
+            <p>Перевод по номеру телефона</p>
+            <input
+              type="number"
+              placeholder="Номер тел."
+              id="phoneInput"
+              value=""
+            />
+          </div>
+          <div class="select-card-block">
+            <p>С какой карты перевести деньги?</p>
+            <select id="cardSelector">
+              <option value="1111">5536-9139-1078-1111</option>
+              <option value="2222">5536-9139-1078-2222</option>
+            </select>
+          </div>
+          <div class="how-transfer-block">
+            <p>Сколько хотите перевести?</p>
+            <input type="number" placeholder="" id="howTransferInput" />
+          </div>
+          <button class="transfer-Button" id="transferBtn">Перевести</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="replenish-modal" id="firstReplenishModal">
+      <div class="replenish-modal-content">
+        <button class="closeBtn" id="firstCloseBtn">&times;</button>
+        <h1>Пополнить Карту 1111</h1>
+        <p class="howReplenish">На сколько вы хотите пополнить карту?</p>
+        <input
+          type="number"
+          placeholder="Введите сумму"
+          class="replenishInput"
+          id="firstReplenishInput"
+          value=""
+        />
+        <button class="replenishBtnInModal" id="firstReplenishBtnInModal">
+          Пополнить
+        </button>
+      </div>
+    </div>
+
+    <div class="replenish-modal" id="secondReplenishModal">
+      <div class="replenish-modal-content">
+        <button class="closeBtn" id="secondCloseBtn">&times;</button>
+        <h1>Пополнить Карту 2222</h1>
+        <p class="howReplenish">На сколько вы хотите пополнить карту?</p>
+        <input
+          type="number"
+          placeholder="Введите сумму"
+          class="replenishInput"
+          id="secondReplenishInput"
+          value=""
+        />
+        <button class="replenishBtnInModal" id="secondReplenishBtnInModal">
+          Пополнить
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

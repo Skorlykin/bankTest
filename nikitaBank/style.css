@@ -1,0 +1,311 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+}
+
+body {
+  background-color: rgb(84, 84, 84);
+}
+
+.main {
+  margin: 0px 15%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 80px;
+  box-sizing: border-box;
+}
+
+.left-panel-header,
+.right-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.logo {
+  width: 180px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.logo:hover {
+  width: 200px;
+}
+
+.header-selector {
+  font-size: 20px;
+  color: #ffffff;
+  margin: 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.header-selector:hover {
+  color: #ffffff41;
+}
+
+.cards-block {
+  width: 100%;
+  height: 100%;
+  background-color: #ffff;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-icon {
+  width: 50px;
+}
+
+.first-card {
+  align-items: center;
+  float: left;
+}
+
+.bot-arrow {
+  margin-top: 6px;
+  width: 20px;
+  align-items: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.bot-img {
+  width: 25px;
+  align-items: center;
+  background: none;
+  border: none;
+  transition: 0.3s;
+}
+
+.card-block {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.first-card-info {
+  display: flex;
+  display: none;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 5px;
+}
+
+.cards-line {
+  width: 100%;
+  height: 1px;
+  background-color: rgb(188, 188, 188);
+}
+
+.second-card-info {
+  display: flex;
+  display: none;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.show {
+  display: flex;
+}
+
+.card-balance-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-status-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status {
+  color: rgb(5, 187, 5);
+}
+
+.replenishBtn {
+  background-color: #edf578;
+  cursor: pointer;
+  padding: 4px;
+  border: 1px solid rgba(164, 164, 164, 0.259);
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.replenishBtn:hover {
+  opacity: 0.5;
+}
+
+.banBtn {
+  background-color: #f57878;
+  cursor: pointer;
+  padding: 4px;
+  border: 1px solid rgba(164, 164, 164, 0.259);
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.banBtn:hover {
+  opacity: 0.5;
+}
+
+.replenish-modal {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1000;
+}
+
+.replenish-modal.show {
+  display: flex;
+}
+
+.replenish-modal-content {
+  background-color: rgb(255, 255, 255);
+  padding: 40px 80px;
+  border-radius: 14px;
+  position: relative;
+  z-index: 1001;
+}
+
+.closeBtn {
+  font-size: 35px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+}
+
+.replenishInput {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.replenishInput::-webkit-inner-spin-button,
+.replenishInput::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.replenishInput:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.replenishBtnInModal {
+  background-color: #edf578;
+  cursor: pointer;
+  padding: 6px 10px;
+  border: 1px solid rgba(164, 164, 164, 0.259);
+  border-radius: 6px;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+
+.replenishBtnInModal:hover {
+  opacity: 0.5;
+}
+
+.transfer-block {
+  width: 100%;
+  height: 100%;
+  margin-top: 30px;
+  background-color: #ffff;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.users {
+  display: flex;
+  padding: 20px 0px;
+  gap: 20px;
+}
+
+.user {
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: red;
+  padding: 20px 30px;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.user-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.user-card:hover {
+  opacity: 0.6;
+}
+
+.user-avatar {
+  display: flex;
+  padding: 20px 30px;
+  border-radius: 50%;
+  background-color: red;
+  align-items: center;
+  justify-content: center;
+}
+
+.dron-avatar {
+  background-color: pink;
+}
+
+.main-phone-transfer-block {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.transfer-Button {
+  max-width: 200px;
+  padding: 12px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #edf578;
+  cursor: pointer;
+  padding: 6px 10px;
+  border: 1px solid rgba(164, 164, 164, 0.259);
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.transfer-Button:hover {
+  opacity: 0.5;
+}
